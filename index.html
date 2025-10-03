@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paleta de Colores - Sitio Web Espiritual</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #2C3E50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .palette-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+        }
+
+        .color-item {
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .color-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .color-box {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            border: 3px solid white;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .color-info h3 {
+            font-size: 1rem;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .color-info p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .usage-section {
+            padding: 30px;
+            background: #f8f9fa;
+        }
+
+        .usage-section h2 {
+            color: #2C3E50;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 400;
+        }
+
+        .usage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .usage-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .usage-item h3 {
+            color: #2C3E50;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .usage-item .color-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .footer {
+            background: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .palette-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .palette-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Paleta de Colores Espirituales</h1>
+            <p>Diseñada para sitios web de encuentros espirituales y comunidades de fe</p>
+        </div>
+
+        <div class="palette-container">
+            <!-- Color 1 -->
+            <div class="color-item" style="background-color: #f8f9fa;">
+                <div class="color-box" style="background-color: #2C3E50;"></div>
+                <div class="color-info">
+                    <h3>#2C3E50</h3>
+                    <p>Azul Oscuro</p>
+                    <p>Textos principales</p>
+                </div>
+            </div>
+
+            <!-- Color 2 -->
+            <div class="color-item" style="background-color: #f8f9fa;">
+                <div class="color-box" style="background-color: #3498DB;"></div>
+                <div class="color-info">
+                    <h3>#3498DB</h3>
+                    <p>Azul Claro</p>
+                    <p>Botones y enlaces</p>
+                </div>
+            </div>
+
+            <!-- Color 3 -->
+            <div class="color-item" style="background-color: #2C3E50; color: white;">
+                <div class="color-box" style="background-color: #F8F9FA;"></div>
+                <div class="color-info">
+                    <h3>#F8F9FA</h3>
+                    <p>Blanco Roto</p>
+                    <p>Fondos principales</p>
+                </div>
+            </div>
+
+            <!-- Color 4 -->
+            <div class="color-item" style="background-color: #f8f9fa;">
+                <div class="color-box" style="background-color: #F1C40F;"></div>
+                <div class="color-info">
+                    <h3>#F1C40F</h3>
+                    <p>Dorado Suave</p>
+                    <p>Acentos espirituales</p>
+                </div>
+            </div>
+
+            <!-- Color 5 -->
+            <div class="color-item" style="background-color: #f8f9fa;">
+                <div class="color-box" style="background-color: #27AE60;"></div>
+                <div class="color-info">
+                    <h3>#27AE60</h3>
+                    <p>Verde Espiritual</p>
+                    <p>Crecimiento y naturaleza</p>
+                </div>
+            </div>
+
+            <!-- Color 6 -->
+            <div class="color-item" style="background-color: #2C3E50; color: white;">
+                <div class="color-box" style="background-color: #BDC3C7;"></div>
+                <div class="color-info">
+                    <h3>#BDC3C7</h3>
+                    <p>Gris Suave</p>
+                    <p>Bordes y elementos secundarios</p>
+                </div>
+            </div>
+
+            <!-- Color 7 -->
+            <div class="color-item" style="background-color: #f8f9fa;">
+                <div class="color-box" style="background-color: #E67E22;"></div>
+                <div class="color-info">
+                    <h3>#E67E22</h3>
+                    <p>Naranja Cálido</p>
+                    <p>Llamadas a la acción</p>
+                </div>
+            </div>
+
+            <!-- Color 8 -->
+            <div class="color-item" style="background-color: #f8f9fa;">
+                <div class="color-box" style="background-color: #E74C3C;"></div>
+                <div class="color-info">
+                    <h3>#E74C3C</h3>
+                    <p>Rojo Terroso</p>
+                    <p>Alertas importantes</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="usage-section">
+            <h2>Guía de Uso de la Paleta</h2>
+            <div class="usage-grid">
+                <div class="usage-item">
+                    <h3><span class="color-dot" style="background-color: #2C3E50;"></span> Textos y Títulos</h3>
+                    <p>Usar el azul oscuro para todos los textos principales y títulos. Proporciona contraste y legibilidad óptima.</p>
+                </div>
+                <div class="usage-item">
+                    <h3><span class="color-dot" style="background-color: #3498DB;"></span> Elementos Interactivos</h3>
+                    <p>El azul claro es ideal para botones, enlaces y elementos en los que el usuario debe hacer clic.</p>
+                </div>
+                <div class="usage-item">
+                    <h3><span class="color-dot" style="background-color: #F1C40F;"></span> Acentos Espirituales</h3>
+                    <p>El dorado suave destaca elementos importantes sin ser demasiado llamativo, manteniendo la serenidad.</p>
+                </div>
+                <div class="usage-item">
+                    <h3><span class="color-dot" style="background-color: #27AE60;"></span> Elementos Naturales</h3>
+                    <p>El verde representa crecimiento y naturaleza, ideal para secciones relacionadas con desarrollo personal.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Paleta de colores diseñada para proyectos espirituales • Propuesta de diseño web</p>
+        </div>
+    </div>
+
+    <script>
+        // Efecto de copiado al hacer clic en un color
+        document.querySelectorAll('.color-box').forEach(box => {
+            box.addEventListener('click', function() {
+                const color = this.style.backgroundColor;
+                const hexColor = rgbToHex(color);
+                
+                // Copiar al portapapeles
+                navigator.clipboard.writeText(hexColor).then(() => {
+                    const originalBackground = this.style.background;
+                    this.style.background = '#2C3E50';
+                    this.innerHTML = '¡Copiado!';
+                    
+                    setTimeout(() => {
+                        this.style.background = originalBackground;
+                        this.innerHTML = '';
+                    }, 1000);
+                });
+            });
+        });
+
+        // Función para convertir RGB a HEX
+        function rgbToHex(rgb) {
+            const result = rgb.match(/\d+/g);
+            if (!result) return rgb;
+            
+            const r = parseInt(result[0]);
+            const g = parseInt(result[1]);
+            const b = parseInt(result[2]);
+            
+            return "#" + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1).toUpperCase();
+        }
+    </script>
+</body>
+</html>
